@@ -76,7 +76,7 @@ export const signupDepartment = async (req, res) => {
     await newDepartment.save();
 
     // Send OTP email
-    await sendEmail(email, 'Verify your VoiceBox Department Account', `Your OTP for verifying your account is: ${otp}\n\nThis OTP is valid for 10 minutes.`);
+    await sendEmail(email, 'Verify your AavajSetu Department Account', `Your OTP for verifying your account is: ${otp}\n\nThis OTP is valid for 10 minutes.`);
 
     res.status(201).json({ message: 'Department registered. Please verify your email.' });
   } catch (err) {

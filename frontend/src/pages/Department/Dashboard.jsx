@@ -37,7 +37,7 @@ export default function Dashboard() {
             <blockquote className="text-xl sm:text-2xl md:text-3xl font-light text-[#1a365d] italic">
               "Excellence in public service is not just a goal, it's a commitment to our citizens"
             </blockquote>
-            <p className="text-[#2c5282] mt-4">- VoiceBox India</p>
+            <p className="text-[#2c5282] mt-4">- AavajSetu India</p>
           </div>
         </div>
 
@@ -125,7 +125,7 @@ export default function Dashboard() {
               <h2 className="text-2xl font-bold text-[#1a365d]">About Us</h2>
             </div>
             <p className="text-slate-600 leading-relaxed mb-4">
-              VoiceBox India is dedicated to bridging the gap between citizens and government departments. 
+              AavajSetu India is dedicated to bridging the gap between citizens and government departments. 
               We provide a transparent platform for efficient grievance management and citizen engagement.
             </p>
             <button

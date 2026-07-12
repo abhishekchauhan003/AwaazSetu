@@ -8,7 +8,7 @@ export const sendComplaintEmail = async ({ toUser, toDept, userName, deptName, c
       service: 'gmail',
       auth: {
         user: process.env.EMAIL_USER,
-        pass: process.env.VOICEBOX_GMAIL_PASS
+        pass: process.env.AavajSetu_GMAIL_PASS
       }
     });
 
@@ -37,7 +37,7 @@ export const sendComplaintEmail = async ({ toUser, toDept, userName, deptName, c
             <strong>Time:</strong> ${formattedTime}
           </div>
 
-          <h2 style="text-align: center; color: #2c3e50; margin-bottom: 20px;">VoiceBox India</h2>
+          <h2 style="text-align: center; color: #2c3e50; margin-bottom: 20px;">AavajSetu India</h2>
           <h3 style="text-align: center; color: #2c3e50; margin-bottom: 30px;">Complaint Application (English)</h3>
 
           <p><strong>Complaint ID:</strong> ${complaintId}</p>
@@ -51,7 +51,7 @@ export const sendComplaintEmail = async ({ toUser, toDept, userName, deptName, c
             ${englishContent}
           </div>
 
-          <p style="text-align: center; color: gray;">You are receiving this email from VoiceBox India.</p>
+          <p style="text-align: center; color: gray;">You are receiving this email from AavajSetu India.</p>
         </div>
         
         <!-- Hindi Application Page -->
@@ -83,7 +83,7 @@ export const sendComplaintEmail = async ({ toUser, toDept, userName, deptName, c
 
     // **Send to User**
     await transporter.sendMail({
-      from: `"VoiceBox India" <${process.env.EMAIL_USER}>`,
+      from: `"AavajSetu India" <${process.env.EMAIL_USER}>`,
       to: toUser,
       subject: `✅ Complaint Registered - ID: ${complaintId}`,
       html: htmlTemplate
@@ -91,7 +91,7 @@ export const sendComplaintEmail = async ({ toUser, toDept, userName, deptName, c
 
     // **Send to Department**
     await transporter.sendMail({
-      from: `"VoiceBox India" <${process.env.EMAIL_USER}>`,
+      from: `"AavajSetu India" <${process.env.EMAIL_USER}>`,
       to: toDept,
       subject: `🚀 New Complaint Received - ID: ${complaintId}`,
       html: htmlTemplate

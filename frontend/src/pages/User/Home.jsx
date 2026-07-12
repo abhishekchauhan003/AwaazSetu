@@ -70,7 +70,7 @@ const Home = () => {
         <div className="max-w-7xl mx-auto relative">
           <div className="text-center mb-12 sm:mb-16">
             <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-4 sm:mb-6 animate-fade-in text-white">
-              VoiceBox India
+              AavajSetu India
             </h1>
             <p className="text-lg sm:text-xl md:text-2xl text-blue-100 max-w-3xl mx-auto leading-relaxed mb-6 sm:mb-8">
               Empowering Citizens, Strengthening Governance
@@ -112,7 +112,7 @@ const Home = () => {
             <blockquote className="text-xl sm:text-2xl md:text-3xl font-light text-[#1a365d] italic">
               "Together we can build a more responsive and accountable governance system"
             </blockquote>
-            <p className="text-[#2c5282] mt-4">- VoiceBox India</p>
+            <p className="text-[#2c5282] mt-4">- AavajSetu India</p>
           </div>
         </div>
 

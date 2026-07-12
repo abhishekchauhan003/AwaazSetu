@@ -32,7 +32,7 @@ export default function Contact() {
           <div className="bg-white rounded-xl p-4 sm:p-8 shadow-xl border border-[#c4a777]/20 overflow-hidden">
             <h2 className="text-xl sm:text-2xl font-serif font-semibold mb-4 sm:mb-6 text-[#1a365d]">Get in Touch</h2>
             <p className="text-[#2c5282] mb-6 sm:mb-8 text-sm sm:text-base">
-              VoiceBox India is your trusted partner in government complaint management. We're here to help you with any questions about our services, technical support, or general inquiries.
+              AavajSetu India is your trusted partner in government complaint management. We're here to help you with any questions about our services, technical support, or general inquiries.
             </p>
             <div className="space-y-4 sm:space-y-6">
               <div className="flex items-start space-x-3 sm:space-x-4">
@@ -41,8 +41,8 @@ export default function Contact() {
                 </div>
                 <div className="min-w-0">
                   <h3 className="font-medium text-[#1a365d] text-sm sm:text-base">Email Us</h3>
-                  <a href="mailto:voiceboxindia.24x7@gmail.com" className="text-[#2c5282] hover:text-[#1a365d] transition-colors text-sm sm:text-base break-all">
-                   voiceboxindia.24x7@gmail.com
+                  <a href="mailto:AavajSetuindia.24x7@gmail.com" className="text-[#2c5282] hover:text-[#1a365d] transition-colors text-sm sm:text-base break-all">
+                   AavajSetuindia.24x7@gmail.com
                   </a>
                 </div>
               </div>
@@ -64,7 +64,7 @@ export default function Contact() {
                 </div>
                 <div className="min-w-0">
                   <h3 className="font-medium text-[#1a365d] text-sm sm:text-base">Visit Us</h3>
-                  <p className="text-[#2c5282] text-sm sm:text-base">VoiceBox India Headquarters<br />Bangalore, Karnataka, India</p>
+                  <p className="text-[#2c5282] text-sm sm:text-base">AavajSetu India Headquarters<br />Bangalore, Karnataka, India</p>
                 </div>
               </div>
             </div>

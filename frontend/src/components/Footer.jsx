@@ -9,7 +9,7 @@ export default function Footer() {
           </p>
           <div className="flex flex-col sm:flex-row justify-center gap-4">
             <div className="text-[#c4a777] py-4 text-center mt-auto">
-              <p>© 2025 VoiceBox India. All rights reserved.</p>
+              <p>© 2025 AavajSetu India. All rights reserved.</p>
             </div>
           </div>
         </div>

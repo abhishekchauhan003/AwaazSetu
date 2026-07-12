@@ -36,11 +36,11 @@ export default function DepartmentNavbar() {
             className="flex items-center space-x-2 text-2xl font-serif font-semibold hover:text-[#c4a777] transition duration-300"
           >
             <img
-              src="https://ik.imagekit.io/vaoxtqclub/logo.png?updatedAt=1747727172734"
-              alt="VoiceBox India Logo"
+              src="https://ik.imagekit.io/u5iolzlm3/ChatGPT%20Image%20Jul%2012,%202026,%2002_26_44%20PM.png"
+              alt="AavajSetu India Logo"
               className="w-8 h-8 object-contain rounded-lg  "
             />
-            <span>VoiceBox India</span>
+            <span>AavajSetu India</span>
           </Link>
 
           {/* Mobile Menu Button */}

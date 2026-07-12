@@ -1,13 +1,13 @@
-# VoiceBoxIndia
+# Aavaj SetuIndia
 
 
-# 🇮🇳 VoiceBox India india
+# 🇮🇳 Aavaj Setu India 
 
-**VoiceBox India** is a citizen-centric platform designed to streamline public grievance redressal by bridging the gap between the people of India and government departments across all states and at the national level.
+**Aavaj Setu India** is a citizen-centric platform designed to streamline public grievance redressal by bridging the gap between the people of India and government departments across all states and at the national level.
 
 ## 🌐 Overview
 
-VoiceBox India empowers both **citizens** and **government departments** through a secure and intelligent complaint management system. The platform offers:
+Aavaj Setu India empowers both **citizens** and **government departments** through a secure and intelligent complaint management system. The platform offers:
 
 - Secure registration and OTP-based email verification for both citizens and departments.
 - AI-powered complaint drafting in **English** and **Hindi**, ensuring professional application quality.
@@ -55,5 +55,5 @@ VoiceBox India empowers both **citizens** and **government departments** through
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/voicebox-india.git
-cd voicebox-india
+git clone https://github.com/yourusername/Aavaj Setu-india.git
+cd Aavaj Setu-india

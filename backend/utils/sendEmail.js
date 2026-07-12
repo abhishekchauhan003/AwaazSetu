@@ -6,13 +6,13 @@ const transporter = nodemailer.createTransport({
   service: "gmail",
   auth: {
     user: process.env.EMAIL_USER,
-    pass: process.env.VOICEBOX_GMAIL_PASS,
+    pass: process.env.AavajSetu_GMAIL_PASS,
   },
 });
 
 const sendEmail = async (to, subject, message) => {
   const mailOptions = {
-    from: `"VoiceBox India" <${process.env.EMAIL_USER}>`,
+    from: `"AavajSetu India" <${process.env.EMAIL_USER}>`,
     to,
     subject,
     html: `
@@ -31,7 +31,7 @@ const sendEmail = async (to, subject, message) => {
           border-radius: 8px;
           box-shadow: 0 2px 15px rgba(0,0,0,0.1);
         ">
-          <h1 style="color: #2c3e50; text-align: center;">VoiceBox India</h1>
+          <h1 style="color: #2c3e50; text-align: center;">AavajSetu India</h1>
           <hr style="border: none; border-top: 2px solid #2c3e50; margin: 20px 0;" />
 
           <h2 style="color: #555; font-size: 20px; text-align: center;">${subject}</h2>
@@ -41,7 +41,7 @@ const sendEmail = async (to, subject, message) => {
           </p>
 
           <p style="margin-top: 20px; font-size: 14px; color: #777; text-align: center;">
-            - VoiceBox India Team
+            - AavajSetu India Team
           </p>
 
           <hr style="border: none; border-top: 1px solid #ddd; margin: 20px 0;" />

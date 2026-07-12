@@ -65,7 +65,7 @@ export const signup = async (req, res) => {
 
     await sendEmail(
       email,
-      'Verify your VoiceBox account',
+      'Verify your AavajSetu account',
       `Your OTP for verifying your account is: ${otp}\n\nThis OTP is valid for 10 minutes.`
     );
 

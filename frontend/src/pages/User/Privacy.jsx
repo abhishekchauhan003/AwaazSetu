@@ -94,9 +94,9 @@ export default function Privacy() {
                   <div>
                     <h3 className="text-base sm:text-lg font-semibold text-[#1a365d] mb-2">Important Notice</h3>
                     <p className="text-[#2c5282] text-sm sm:text-base">
-                      By using VoiceBox India, you consent to our privacy policy. We may update this policy periodically, 
+                      By using AavajSetu India, you consent to our privacy policy. We may update this policy periodically, 
                       and we will notify you of any significant changes. For any privacy-related concerns, 
-                      please contact our data protection officer at privacy@voiceboxindia.com
+                      please contact our data protection officer at privacy@AavajSetuindia.com
                     </p>
                   </div>
                 </div>
